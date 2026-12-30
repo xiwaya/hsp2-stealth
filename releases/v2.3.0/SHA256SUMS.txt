@@ -1,0 +1,2 @@
+bbba6de22b332cdbfb192cf534e191333b3d0935e2ab16a1e6dd71c710f1ef02  hsp2-server-arm64.tar
+8c204a2a5a82cafd7f6553d29a2a20319aa001ccff95a06046e7fd4bfb3453e5  HomeStealth-v2-arm64.apk
