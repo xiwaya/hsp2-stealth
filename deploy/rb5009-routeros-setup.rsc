@@ -20,7 +20,7 @@
   # 1. Config variables (pure ASCII for safe WinBox Terminal paste)
   # ----------------------------------------------------------------------------
   :local diskPrefix  "usb1"
-  :local tarUrl      "https://raw.githubusercontent.com/xiwaya/hsp2-stealth/v2.3.7/releases/v2.3.7/hsp2-server-arm64.tar"
+  :local tarUrl      "https://raw.githubusercontent.com/xiwaya/hsp2-stealth/v2.3.8/releases/v2.3.8/hsp2-server-arm64.tar"
   :local bridgeName  "bridge-hsp"
   :local vethName    "veth-hspv2"
   :local ctrName     "hsp2-stealth"
@@ -40,7 +40,7 @@
   :local dnsServer   "192.168.88.1"
   :local enableIpv6  true
 
-  :local tarFile     ($diskPrefix . "/hsp2-server-arm64-v2.3.7.tar")
+  :local tarFile     ($diskPrefix . "/hsp2-server-arm64-v2.3.8.tar")
   :local cfgDir      ($diskPrefix . "/hsp2/config")
   :local urisFile    ($cfgDir . "/pairing-uris.txt")
   :local rootDir     ($diskPrefix . "/hsp2/rootfs")
